@@ -37,7 +37,11 @@ IG 帳號 @betterflow.lab 的輪播貼文：職場 AI 指令教學，從企劃�
 ### Podcast 精華短影音（9:16）
 3 秒 hook 標題、逐字字幕、去除停頓與贅字、調色、推近與白閃特效。
 
-[觀看影片](video/podcast-clip-reel.mp4)
+點圖片播放影片 ▶
+
+<a href="https://maxdhquhdh.github.io/portfolio/video/podcast-clip-reel.mp4"><img src="images/podcast-clip-thumb.jpg" alt="Podcast 精華短影音" width="240"></a>
+
+備用連結：[Upwork 作品頁](https://www.upwork.com/freelancers/~01ab59132ec76b8eb6?p=2127559392500404224)
 
 配樂：Mining by Moonlight - Kevin MacLeod（incompetech.com），CC BY 4.0
 
